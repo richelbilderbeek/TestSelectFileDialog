@@ -2,7 +2,7 @@
 site_name = "TestSelectFileDialog"
 site_url = "https://richelbilderbeek.github.io/TestSelectFileDialog/"
 repo_url = "https://github.com/richelbilderbeek/TestSelectFileDialog"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
